@@ -10,6 +10,8 @@ A small Chrome extension for tracking which Transformice badges, titles, shop it
 2. Click **Add to Chrome**.
 3. Confirm by clicking **Add extension**.
 
+If you're using a Firefox-based browser: [![Firefox Add-ons](https://img.shields.io/badge/Firefox_Add--ons-Available-orange?logo=firefox)](https://addons.mozilla.org/en-US/firefox/addon/transformice-wiki-tracker/)
+
 Once installed, open the [Transformice Wiki page](https://transformice.fandom.com/wiki/Chest) and the tracker will be ready to use.
 
 ## Usage
